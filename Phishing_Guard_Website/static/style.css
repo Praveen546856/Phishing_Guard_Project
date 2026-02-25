@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    background: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main card */
+.container {
+    width: 430px;
+    margin: 120px auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 18px;
+    color: #212529;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    resize: none;
+    font-size: 14px;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #0d6efd;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #0b5ed7;
+}
+
+/* Result box common */
+.result-box {
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 10px;
+    animation: fadeIn 0.4s ease-in;
+}
+
+.result-box h3 {
+    margin-bottom: 6px;
+}
+
+.result-box p {
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+/* SAFE email */
+.safe {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+/* SPAM email */
+.spam {
+    background: #f8d7da;
+    color: #842029;
+}
+
+/* PHISHING email */
+.phishing {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+/* Detected URL box */
+.url {
+    word-break: break-all;
+    background: #f1f1f1;
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #000;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
